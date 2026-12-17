@@ -18,7 +18,7 @@ group :development do
   if RUBY_VERSION < "2.7"
     gem "rack", "< 3"
   else
-    gem "rackup"
+    gem "rackup", ">= 2.3.0"
   end
   gem "cucumber"
   gem "minitest"
